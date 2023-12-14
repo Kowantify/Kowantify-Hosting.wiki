@@ -1,3 +1,3 @@
-### Ports Opened For Minecraft:
-## We provide 3 ports that users can use for their servers, UDP and TCP for each port!
+## Ports Opened For Minecraft:
+# We provide 3 ports that users can use for their servers, UDP and TCP for each port!
 Example: 25565 (MinecrafT), 19132 (Geyser), and 24454 (Voice Chat)
