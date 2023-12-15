@@ -1,3 +1,7 @@
+## Changing Minecraft Server Type/JAR After Ordering
+You can change your Minecraft server to Fabric, Vanilla, Paper, Waterfall, and more!
+Forge is the only one where you'll need to submit a support ticket to get changed over! We are currently setting this as a top priority to get this added!
+
 ### Ports Opened
 We provide 3 ports that users are assigned for their servers, UDP and TCP for each port!
 Example: 25565 (Minecraft), 19132 (Geyser), and 24454 (Voice Chat)
