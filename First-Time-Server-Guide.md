@@ -1,6 +1,6 @@
 
 ***
-## Forge
+## Forge Setup
 Forge admittedly isn't where I want it to be, and am very much hoping that in the future we have a better solution for working around hiccups
 Once you install the forge server, it will default to the last version we set it to (as of now is 1.20.4)
 
@@ -24,7 +24,7 @@ Example Configuration for Forge 1.20.4
 
 ***
 
-## How to get Geyser (cross platform plugin) to work?
+## Geyser Setup (cross platform spigot plugin)
 
 Please go into your files, and navigate to the "plugins" folder
 
