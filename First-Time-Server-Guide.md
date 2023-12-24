@@ -5,6 +5,7 @@ Once you install the forge server, it will default to the last version we set it
 To change the version, you have to change the "startup" section in the panel
 
 Enter the "forge-version" exactly as shown from the "https://files.minecraftforge.net/net/minecraftforge/forge/" website for the version you want
+
 Example: "1.20.4-49.0.11"
 
 Click "re-install server" in the settings tab
