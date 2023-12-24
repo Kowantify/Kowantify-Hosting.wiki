@@ -22,10 +22,16 @@ Example Configuration for Forge 1.20.4
 
 ***
 
-
 ## How to get Geyser (cross platform plugin) to work?
+
 Please go into your files, and navigate to the "plugins" folder
+
 Find the Geyser.yml file
+
 Open the file and change the "port" to one of the 2 extra allocated ports your server has
+
 Now restart your server in the panel
+
 You should be able to join your server on bedrock clients connecting to your server utilizing "you server ip:your port you chose"
+
+***
