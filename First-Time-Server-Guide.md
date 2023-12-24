@@ -28,7 +28,7 @@ Please go into your files, and navigate to the "plugins" folder
 
 Find the Geyser.yml file
 
-Open the file and change the "port" to one of the 2 extra allocated ports your server has (check network tab and look for additional ports not labeled "primary" and give it a name in the note so you remember what is being used for
+Open the file and change the "port" to one of the 2 extra allocated ports your server has (check network tab and look for additional ports not labeled "primary" and give it a name in the note so you remember what is being used for)
 
 Now restart your server in the panel
 
