@@ -4,18 +4,21 @@ Once you install the forge server, it will default to the last version we set it
 
 To change the version, you have to change the "startup" section in the panel
 
-Enter the "forge-version" exactly as shown from the "https://files.minecraftforge.net/net/minecraftforge/forge/" website for the version you want
-
+Enter the "forge-version" exactly as shown from the "https://files.minecraftforge.net/net/minecraftforge/forge/" website for the version you want | 
 Example: "1.20.4-49.0.11"
 
 Click "re-install server" in the settings tab
 
-Go to the files tab, and rename the .jar file | Example: "forge-1.20.4-49.0.11-shim.jar" | to "server.jar" (to match the "Server Jar" variable in the startup tab)
+Go to the files tab, and find the name of the forge .jar file | Example: "forge-1.20.4-49.0.11-shim.jar" |
+
+Change the "Server Jar File" in the startup tab to the same name as the jar file | Example: "forge-1.20.4-49.0.11-shim.jar" |
 
 Start the server
 
 DON'T FORGET TO CHANGE THE DOCKER IMAGE IF YOU ARE HAVING PROBLEMS LAUNCHING!
 
+Example Configuration for Forge 1.20.4
+![image](https://github.com/Kowantify/Kowantify-Hosting/assets/153790092/7ce92876-312e-411f-9a95-464666d8c918)
 
 ***
 
