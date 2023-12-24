@@ -1,3 +1,5 @@
+
+***
 ## Forge
 Forge admittedly isn't where I want it to be, and am very much hoping that in the future we have a better solution for working around hiccups
 Once you install the forge server, it will default to the last version we set it to (as of now is 1.20.4)
