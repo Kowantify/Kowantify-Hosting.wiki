@@ -6,6 +6,7 @@ Forge is the only one where you'll need to submit a support ticket to get change
 ### Ports Opened
 We provide 3 ports that users are assigned for their servers, UDP and TCP for each port!
 Example: 25565 (Minecraft), 19132 (Geyser), and 24454 (Voice Chat)
+These can be assigned to any plugin you have such as Dynmap, Voicechat, Geyser ETC
 
 ### Dedicated IP
 We don't have dedicated IPs YET, we are looking for ways to provide this for users in the best way possible
