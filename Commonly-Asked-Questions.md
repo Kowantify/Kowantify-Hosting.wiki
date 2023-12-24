@@ -1,7 +1,6 @@
 # Please reach out before ordering if you have ANY questions!
 
-## Changing Minecraft Server Type/JAR After Ordering
-You can change your Minecraft server to Fabric, Vanilla, Paper, Waterfall, and more!
+## Changing Minecraft Server Type To Forge After Ordering
 Forge is the only one where you'll need to submit a support ticket to get changed over! We are currently setting this as a top priority to get this added!
 
 ### Ports Opened
