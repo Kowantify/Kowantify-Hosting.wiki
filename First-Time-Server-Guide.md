@@ -3,7 +3,7 @@ Please go to the panel for your server after any order, and ensure the EULA has 
 
 ***
 
-## Crashing On First Startup
+## Crashing On Startup
 This is usually caused by the "docker java" image being out of date / deprecated for the version you are playing
 
 Please go to the "startup" section in the panel and change the "docker" image to a different version (newer version of MC require newer versions of java)
