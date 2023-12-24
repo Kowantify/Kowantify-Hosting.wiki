@@ -1,7 +1,7 @@
 # Please reach out before ordering if you have ANY questions!
 
 ## Changing Minecraft Server Type To Forge After Ordering
-Forge is the only one where you'll need to submit a support ticket to get changed over! We are currently setting this as a top priority to get this added!
+Forge is the only one where you'll need to submit a support ticket to get changed over! We are currently waiting on an update which allows users to change their order up front!
 
 ### Ports Opened
 We provide 3 ports that users are assigned for their servers, UDP and TCP for each port!
