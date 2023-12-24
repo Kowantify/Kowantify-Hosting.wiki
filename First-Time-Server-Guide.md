@@ -1,5 +1,15 @@
 
+
+
+## First Time Setup
+Please go to the panel for your server after any order, and ensure the EULA has been accepted (just press start in the console and wait a couple seconds)
+
+## Crashing On First Startup
+This is usually caused by the "docker java" image being out of date / deprecated for the version you are playing
+
+Please go to the "startup" section in the panel and change the "docker" image to a different version (newer version of MC require newer versions of java)
 ***
+
 ## Forge Setup
 Forge admittedly isn't where I want it to be, and am very much hoping that in the future we have a better solution for working around hiccups
 Once you install the forge server, it will default to the last version we set it to (as of now is 1.20.4)
